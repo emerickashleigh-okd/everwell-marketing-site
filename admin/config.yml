@@ -1,0 +1,75 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "content"
+    label: "Page Content"
+    files:
+      - name: "home"
+        label: "Homepage"
+        file: "content.json"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading — line 1", name: "headingLine1", widget: "string" }
+              - { label: "Heading — emphasized word", name: "headingEm", widget: "string" }
+              - { label: "Heading — line 2", name: "headingLine2", widget: "string" }
+              - { label: "Subheading", name: "lede", widget: "text" }
+              - { label: "Primary button text", name: "ctaPrimary", widget: "string" }
+              - { label: "Secondary button text", name: "ctaSecondary", widget: "string" }
+
+          - label: "Principles strip (dark banner)"
+            name: "strip"
+            widget: "list"
+            field: { label: "Item", name: "item", widget: "string" }
+
+          - label: "Services section"
+            name: "services"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subheading", name: "lede", widget: "text" }
+              - label: "Service items"
+                name: "items"
+                widget: "list"
+                summary: "{{title}}"
+                fields:
+                  - { label: "Number", name: "index", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Body", name: "body", widget: "text" }
+              - { label: "CTA card title", name: "ctaTitle", widget: "string" }
+              - { label: "CTA card body", name: "ctaBody", widget: "string" }
+              - { label: "CTA button text", name: "ctaButton", widget: "string" }
+
+          - label: "Approach section"
+            name: "approach"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Paragraph 1", name: "paragraph1", widget: "text" }
+              - { label: "Paragraph 2", name: "paragraph2", widget: "text" }
+              - label: "Steps"
+                name: "steps"
+                widget: "list"
+                summary: "{{title}}"
+                fields:
+                  - { label: "Number", name: "num", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Body", name: "body", widget: "text" }
+
+          - label: "Contact section"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Subheading", name: "lede", widget: "text" }

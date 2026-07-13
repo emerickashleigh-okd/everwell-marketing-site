@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Everwell Marketing mark">
+  <circle cx="32" cy="32" r="32" fill="#12302B"/>
+  <path d="M19 41 C18 24, 33 13, 47 15 C45 29, 34 40, 19 41 Z" fill="#C9A15A"/>
+  <path d="M21 40 C28 32, 37 23, 46 16" stroke="#12302B" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "eyebrow": "Marketing for Member & Patient Engagement",
+    "headingLine1": "Marketing built for",
+    "headingEm": "lasting",
+    "headingLine2": "engagement.",
+    "lede": "Everwell Marketing helps healthtech, clinical, and membership organizations sharpen their positioning, design lifecycle engagement, and build brands that keep members and patients showing up — not just signing up.",
+    "ctaPrimary": "Start a conversation",
+    "ctaSecondary": "See how we help"
+  },
+  "strip": [
+    "Engagement over acquisition",
+    "Clarity over cleverness",
+    "Systems over stunts",
+    "Long-term over last-minute"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": "Consulting focused on what keeps people engaged.",
+    "lede": "We work across five disciplines — often together, sometimes standalone — depending on where member or patient engagement needs the most attention right now.",
+    "items": [
+      {
+        "index": "01",
+        "title": "Positioning",
+        "body": "Find the story only you can tell. We clarify who you serve — members, patients, or both — why they choose you, and how to say it so it actually lands."
+      },
+      {
+        "index": "02",
+        "title": "Lifecycle Engagement",
+        "body": "Meet members and patients at every stage of their journey — onboarding, activation, adherence, and retention — instead of stopping the moment they sign up."
+      },
+      {
+        "index": "03",
+        "title": "Value Propositions",
+        "body": "Sharpen the promise at the center of your marketing so every touchpoint — portal, app, campaign, or care team — says the same clear thing."
+      },
+      {
+        "index": "04",
+        "title": "Brand",
+        "body": "Build a brand foundation — voice, narrative, and identity — that earns trust with members and patients and holds up as you scale."
+      },
+      {
+        "index": "05",
+        "title": "Content Creation",
+        "body": "Content built to educate, activate, and retain — from patient education to member communications — not just fill a calendar."
+      }
+    ],
+    "ctaTitle": "Not sure where to start?",
+    "ctaBody": "That's the first thing we help sort out.",
+    "ctaButton": "Start a conversation"
+  },
+  "approach": {
+    "eyebrow": "Why Everwell",
+    "heading": "Engagement that compounds, not campaigns that expire.",
+    "paragraph1": "Most healthtech and membership marketing is built to spike at sign-up and fade after. We build the opposite — positioning, systems, and content that keep members and patients engaged long after the first click join.",
+    "paragraph2": "We work as an embedded partner, not a vendor checking off deliverables. That means fewer, sharper recommendations — and an engagement foundation that still makes sense two years from now.",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Understand",
+        "body": "We start with your members or patients, your care or service model, and where engagement is dropping off."
+      },
+      {
+        "num": "2",
+        "title": "Design",
+        "body": "We build the positioning, message, and lifecycle engagement strategy that keeps people showing up."
+      },
+      {
+        "num": "3",
+        "title": "Sustain",
+        "body": "We put systems and content in place so engagement keeps building instead of resetting every quarter."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "heading": "Tell us where engagement is falling off.",
+    "lede": "Share a bit about your organization and who you serve — members, patients, or both. We read every message and reply personally."
+  }
+}
